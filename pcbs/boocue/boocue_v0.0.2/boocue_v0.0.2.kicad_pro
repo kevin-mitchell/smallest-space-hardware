@@ -756,7 +756,7 @@
         "uuid": "47fc15b4-6497-4d2a-856e-b94be66054ea"
       }
     ],
-    "used_designators": "POWER_SWITCH1,Sleep1,LED7-8,Reset1,C5,U3,SW3,BOOT1,J3-6,J8,RESET2,D2,#PWR3-4,#PWR7-8,#PWR12-13,#PWR18-19,#PWR21,#PWR23-26,#PWR52-53,#PWR69-70,R1,R6-8",
+    "used_designators": "POWER_SWITCH1,Sleep1,LED7-8,Reset1,C5-6,U3,SW3,BOOT1,J3-6,J8,RESET2,D2,#PWR3-4,#PWR7-8,#PWR12-13,#PWR18-19,#PWR21,#PWR23-26,#PWR52-53,#PWR55,#PWR67,#PWR69-70,R1,R6-8",
     "variants": []
   },
   "sheets": [
